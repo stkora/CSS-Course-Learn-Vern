@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+   
+    <title>Example of Specificity</title>
+    <style type="text/css">
+        body{
+            text-align: center;
+            background-color: lightgreen;
+            font-size: 30px;
+            color:black;
+        }
+      /*example specificity-1*/
+
+        /* #rajib{
+            background-color: yellow;
+
+        }
+         div[id=rajib]{
+            background-color: blue;
+         } */
+        /*example specificity 2*/
+         /* div{
+            background-color: red;
+         }
+         div{
+            background-color: yellow;
+         } */
+        .abc{
+            background-color: red;
+
+          }
+          div{
+            background-color: yellow;
+          }
+
+    </style>
+   
+</head>
+<body>
+     <!--Example of  specificity-1 -->
+    <!-- <div id="rajib">This is Learnvern</div> -->
+     
+    <!-- Example of specificity-2 -->
+    <!-- <h2>Example of Equal specificity</h2>
+    <div>This is Learnvearn</div> -->
+
+    <!--Example of specificity-3-->
+    <h4>Example of Equal specificity</h4>
+    <div class="abc">This is Learnvearn</div>
+</body>
+</html>
+
+

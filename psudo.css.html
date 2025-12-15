@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Example ::first line</title>
+    <style type="text/css">
+        body{
+            text-align: center;
+        }
+        h4::first-line{
+            font-family: lucida calligraphy;
+            font-size: 1cm;
+            color:red;
+            text-shadow: 5px 8px 9px green;
+        }
+        h4{
+            color:blue;
+        }
+         h5::before{
+            content:"Hello,Everyone";
+            color:red;
+            
+        }
+        h5{
+            color:rgb(183, 0, 255);
+        }
+        h3::after{
+            content:"Thak you.";
+            color:blueviolet;
+        }
+        h3{
+            color:black;
+        }
+        h2::selection{
+            color:red;
+            background-color: yellow;
+        }
+        h2{
+            color:black;
+        }
+        #curvedarrow{
+            margin: 0 auto;
+            position: relative;
+            width:0;
+            height:0;
+            border-top: 10px solid transparent;
+            border-right: 10px solid red;
+            transform: rotate(10deg);
+        }
+        #curvedarrow::after{
+            content: "";
+            position: absolute;
+            border:0 solid transparent;
+            border-top: 3px solid red;
+            border-radius: 20px 0 0;
+            top:-12px;
+            left:-9px;
+            width: 12px;
+            height:12px;
+            transform: rotate(45deg);
+        }
+
+    </style>
+</head>
+<body>
+    <!-- <h1>Welcom to lernvern.This is a wonderful place to learn programing language in vernacular language.</h1> -->
+    <h2>Welcom to lernvern.This is a wonderful place to learn programing language in vernacular language.</h2>
+    <h4>Welcom to lernvern.This is a wonderful place to learn programing language in vernacular language.</h4>
+    <h5>Welcom to lernvern.This is a wonderful place to learn programing language in vernacular language.</h5>
+    <h3>Welcom to lernvern.This is a wonderful place to learn programing language in vernacular language.</h3>
+    <div id="curvedarrow"></div>
+</body>
+</html>

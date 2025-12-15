@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 3D transform : translate()</title>
+    <style type="text/css">
+        div{
+            width: 300px;
+            height: 100px;
+            background-color: yellow;
+            border: 1px solid red;
+           
+        }
+        .translate {
+             transform: translate(100px,80px);
+        }
+        .rotated {
+            margin: 120px;
+
+            transform: rotate(30deg);
+        }
+        .scale {
+            margin: 150px;
+            transform: scale(0.9,2);
+
+        }
+        .skew{
+            transform: skew(30deg,20deg);
+
+        }
+
+        .skew-x {
+            margin: 100px;
+            transform: skewX(30deg);
+
+        }
+        .skew-y {
+            transform: skewY(30deg);
+
+        }
+
+
+    </style>
+</head>
+<body>
+            <!-- translate property -->
+    <div class="translate">
+        This is a div  element without rotation.
+    </div>
+    <br><br>
+
+        <!-- rotated property -->
+    <div class="rotated">
+        This is a div  element that is going to be translated in 30deg.
+    </div>
+
+       <!-- scale  property -->
+    <div class="scale">
+        This is a div  element that is going to be scale.
+    </div>
+
+       <!-- skew property -->
+    <div class="skew">
+        This is a div  element that is going to be skew along with y deric.
+    </div>
+
+       <!-- skew-X  property -->
+    <div class="skew-x">
+        This is a div  element that is going to be skew along with x direc.
+    </div>
+
+       <!-- skew-y  property -->
+    <div class="skew-y">
+        This is a div  element that is going to be skew along with y deric.
+    </div>
+    
+</body>
+</html>

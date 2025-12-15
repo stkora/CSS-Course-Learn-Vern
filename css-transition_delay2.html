@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of css transition delay property</title>
+    <style type="text/css">
+        body {
+            text-align: center;
+            
+        }
+        div {
+
+            width:100px ;
+            height: 100px;
+            background-color:skyblue ;
+            transition-property:background-color;
+            transition-duration: 1s;
+            transition-delay :0.5s;
+
+             /* for safari browser */
+            -webkit-transition-property: width;
+            -webkit-transition-duration: 1s;
+            -webkit-transition-delay:0.5s;
+
+            /* for  mozila  browser */
+            -moz-transition-property: width;
+            -moz-transition-duration: 1s;
+            -moz-transition-delay:0.5s;
+            
+        } 
+        div:hover{
+            background-color: red;
+
+        }
+        div:hover {
+            width: 300px;
+
+        }
+
+    </style>
+</head>
+<body>
+    <h3>Hover the div to change the color.</h3>
+    <div class="div1">
+
+    </div>
+
+    <br><br>
+
+    <h3>Hover the div to change the width.</h3>
+    <div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example css  Resize prooerty </title>
+    <style type="text/css">
+
+        div{
+            border: 2px solid black;
+            padding: 20px;
+            font-size: 20px;
+            background-color: lightgreen;
+            width: 300px;
+        }
+        .resize-horizontal {
+            /* resize: none; */
+            resize: horizontal;
+            overflow:auto ;
+
+        }
+        .resize-vertically {
+             /* resize: none; */
+            resize: vertical;
+            overflow:auto ;
+
+        }
+        .resize-both {
+            /* resize: none; */
+            resize: both;
+            overflow:auto ;
+
+        }
+
+    </style>
+</head>
+<body>
+    <h3>Example of Horizotal resize</h3>
+    <div class="resize-horizontal">
+        <p>This is the div</p>
+        <p>To cheack resize property, click and drag the rightmost bottm icons</p>
+    </div>
+    
+    <br><br>
+    
+    <h3>Example of Verytical resize</h3>
+
+    <div class="resize-vertically">
+        <p>This is the div</p>
+        <p>To cheack resize property, click and drag the rightmost bottm icons</p>
+    </div>
+
+    <br><br>
+    <h3>Example of Both  resize</h3>
+    <div class="resize-both">
+        <p>This is the div</p>
+        <p>To cheack resize property, click and drag the rightmost bottm icons</p>
+    </div>
+</body>
+</html>

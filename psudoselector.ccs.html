@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Example of Psudo Selector</title>
+    <style type="text/css">
+    .background-lightgreen{
+        background-color: lightgreen;
+        padding: 10px;
+        text-align: center;
+    }
+    .background-lightgreen :hover{
+        background-color: cyan;
+        color:white;
+        
+    }
+    .background-anchor {
+        background-color: white;
+        text-align: center;
+
+    }
+    .background-anchor a:active{
+        color: green;
+    }
+    .background-anchor a:visited{
+        color:yellow;
+    }
+    p:lang(fr){
+        color:blue;
+    }
+    input:focus {
+        border: 1px solid lightblue; 
+        box-shadow: 10px 10px 10px black;
+        color:blue;
+        width:150px;
+    }
+    body{
+        text-align: center;
+    }
+    h1::first-letter{
+        font-family: lucida calligraphy;
+        font-size: 3cm;
+        color: red;
+        text-shadow: 5px 8px 9px green;
+    }
+    h1{
+        color: blue;
+    }
+    
+    </style>
+</head>
+<body>
+    <div class="background-lightgreen">
+        <a href="" target="_blank"></a>
+        <p>This is a Div tag.</p>
+
+    </div>
+    <div class="background-anchor">
+        <a href="https://www.learnvern.com/" target="_blank">This is a link</a>
+        <p>This p tag is without Lang attributes</p>
+        <p lang="fr">This p tag is with Lang attributes</p>
+        <input type="text" name="firstName" placeholder="First Name">
+        <h1>Welcome to learnvern</h1>
+        
+
+
+
+    </div>
+</body>
+</html>

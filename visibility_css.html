@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Visibility with css</title>
+    <style type="text/css">
+        body {
+            text-align: center;
+        }
+        div{    
+            margin: 0 auto;
+            width: 200px;
+            border: 1px solid #adadad;
+            background-color: lightgreen;
+            padding: 20px;
+            
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1 style="visibility: visible;">This is for visibility : visible porperty</h1>
+    <h1 style="visibility: hidden;">This is for visibility : hidden property</h1>
+
+    <button onclick="hideshow()">hide or show</button>
+    <br><br>
+    <div id="myDiv">
+        This is the division that will get hidden or visible
+    </div>
+
+    <p>The above div will hide and show on click  the button.</p>
+
+    <!--Javascript function use-->
+    <script type="text/Javascript">
+         function hideshow() {
+            if (document.getElementById("myDiv").style.visibility == "visible") {
+                document.getElementById("myDiv").style.visibility = "hidden";
+
+            }
+            else {
+                document.getElementById("myDiv").style.visibility = "visible";
+
+            }
+            
+         }
+    </script>
+
+</body>
+</html>

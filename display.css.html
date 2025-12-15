@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Example Display property</title>
+    <style type="text/css">
+        h1{
+            background-color: red;
+            text-align: center;
+        }
+        span{
+            background-color: none;
+        }
+        a{
+            background-color: cyan;
+        }
+        ul{
+            list-style-type: none;
+        }
+        li{
+            display: inline;
+        }
+        #display-inline li{
+            display: inline;
+        }
+        .inline-block li{
+        display: inline;
+       }
+       .display-block span{
+        display:block;
+
+       }
+       .display-flex {
+        display: flex;
+       }
+       .display-flex div{
+        padding: 10px;
+        background-color: white;
+        border: 10px solid lightgreen;
+        text-align: center;
+
+       }
+    </style>
+</head>
+<body>
+    <!-- Explaning Display Property -->
+    <!-- <h1>This is a Heading Tag</h1>
+    <br>
+    <span>This is a span</span>
+    <a href="">This is the link</a> -->
+    <h1>Week Days</h1>
+<!-- Example of display inline porperty -->
+    <ul id="display-inline">
+        <li>sunday</li>
+        <li>Monday</li>
+        <li>Tuesday</li>
+        <li>Wenesday</li>
+        <li>thursday</li>
+        <li>friday</li>
+        <li>Saturday</li>
+        
+    </ul>
+
+    <!-- Example of display inline-block porperty -->
+    <ul class="inline-block">
+        <li>sunday</li>
+        <li>Monday</li>
+        <li>Tuesday</li>
+        <li>Wenesday</li>
+        <li>thursday</li>
+        <li>friday</li>
+        <li>Saturday</li>
+        
+    </ul>
+    <!-- Example of display inline-block porperty -->
+    <!-- <ul class="display-block">
+        <li>sunday</li>
+        <li>Monday</li>
+        <li>Tuesday</li>
+        <li>Wenesday</li>
+        <li>thursday</li>
+        <li>friday</li>
+        <li>Saturday</li>
+        
+    </ul> -->
+    <!-- Example of display inline-block porperty -->
+    <div class="display-block">
+        <span>sunday</span>
+        <span>Monday</span>
+        <span>Tuesday</span>
+        <span>Wenesday</span>
+        <span>thursday</span>
+        <span>friday</span>
+        <span>Saturday</span>
+        <br><br>
+        <!-- example display : none-porpety -->
+        <div>This is Visible</div>
+        <div style="display:none">This is Hidden</div>
+        
+    </div>
+    <br>
+    <br>
+    <!-- Example display: flex-property -->
+     <div class="display-flex">
+         <div>1</div>
+         <div>2</div>
+         <div>3</div>
+     </div>
+
+   
+</body>
+</html>

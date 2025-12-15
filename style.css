@@ -1,0 +1,55 @@
+h4{
+    color:brown;
+    background-color: rgb(32, 216, 32);
+    font-size: medium;
+    padding: auto;
+    text-align: center;
+
+}
+ #para1{
+            color: rgb(5, 29, 29);
+            background-color:pink ;
+            font-size: medium;
+            padding: auto;
+            text-align:right;
+        }
+         /*Color-for h2 tags*/
+        h2{
+            color:blue;
+            background-color: yellow;
+            padding: 20px;
+            font-size: medium;
+            text-align: center;
+            
+        }
+        /* Color-For-h3 Tags*/
+        h3{
+            color:rgb(0, 255, 72);
+            background-color: rgb(54, 54, 26);
+            padding: 20px;
+            font-size: medium;
+            text-align: center;
+            
+        }
+        /* Example of position of css */
+        div{
+            position: absolute;
+            /* position: relative; */
+            width: 150px;
+            height: 200px;
+            font-size: 20px;
+        }
+        .class-len{
+            border: 2px solid green;
+            right: 250px;
+        }
+        .class-per{
+            border: 2px solid blue;
+            right:60%;
+        }
+    .class-auto{
+        border: 2px solid orange;
+        right: auto;
+    }
+
+        

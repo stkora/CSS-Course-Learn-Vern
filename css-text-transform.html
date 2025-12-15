@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example css Text Transformation</title>
+    <style type="text/css">
+        div {
+            width: 150px;
+            border: 1px solid;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: clip;
+
+        }
+        div:hover{
+            overflow: visible;
+        }
+
+    </style>
+</head>
+<body>
+
+                    <!-- example of css text-transformation -->
+    <h3>Example Text Transformation : Capitilize</h3>
+    <p style="text-transform: capitalize;">This is the Paragraph to be Converted to Capatilized.</p>
+
+    <h3>Example Text Transformation : Upercase</h3>
+    <p style="text-transform: uppercase;">This is the Paragraph to be Converted to Upercase.</p>
+
+    <h3>Example Text Transformation : lowercase</h3>
+    <p style="text-transform: lowercase;">THIS THE PARAGRAPH TO  TO BE CONVERTED LOWERCASE</p>
+
+    <h3>Example Text Transformation : none</h3>
+    <p style="text-transform: none;">THIs The PARAGRAPH of mix CHARacter</p>
+
+
+                     <!-- Exampe of css text-overflow -->
+    <div style="text-overflow: clip;">
+        This is the very long text that is going out of the div width
+    </div>
+
+    <div style="text-overflow: ellipsis;">
+        This is the very long text that is going out of the div width
+    </div>
+
+</body>
+</html>

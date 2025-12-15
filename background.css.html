@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Example of backgraound property</title>
+    <style type="text/css">
+        body{
+            background-image: url('image/rajib.jpg');
+            background-size:1100px 1100px;
+            background-repeat:no-repeat;
+            background-attachment:scroll;
+            /* background-position:bottom; */
+        }
+        p{
+             background-color: red;
+             color:white;
+             text-align: center;
+             /* border:10px solid; */
+             /* border-width: thin; */
+             /* border-width: medium; */
+             /* border-width: thick; */
+             /* border-style:none;
+             border-style: dotted; */
+             /* border-style: dashed; */
+             /* border-style: solid; */
+             /* border-style: double; */
+             /* border-style: groove; */
+             /* border-style: ridge; */
+             /* border-style: inset; */
+             /* border-style: outset; */
+             /* border-style: hidden; */
+             /* border-color:rgb(150,0,255); */
+             /* border-color:  #0fe2d8 ; */
+             /* border-radius:10px 0px 30px 50px; */
+             /* border-top-left-radius: 50px; */
+             /* border-bottom-right-radius: 50px; */
+             /* border-bottom-left-radius: 50px; */
+             /* border-bottom-right-radius: 50px; */
+
+        }
+        table,table tr th,table tr td{
+            border: 2px solid;
+        }
+        table{
+            border-collapse: separate;
+            border-spacing: 0px 40px;
+            /* border-collapse: collapse; */
+        }
+        .outline{
+            margin:50px auto;
+            text-align: center;
+            width:500px;
+            color: white;
+            background-color: red;
+            border: 10px solid lightgreen;
+            padding: 10px;
+            outline-width: 3px;
+            outline-style: solid;
+            outline-color: blue;
+            outline-offset: 10px;
+        }
+        h1{
+            border:30px solid;
+            /* border-image: url('image/santali.st.jpg') 10px 30px stretch; */
+            border-image: linear-gradient(orange,green,blue) 40 / 30px  10px stretch; 
+        }
+    </style>
+   
+</head>
+<body>
+    <!-- <p>This is an example of Backgraound color</p>
+    <P>This is onother p tag.</P> -->
+<div class="outline">
+    <P>This p tag has an otline created.</P>
+</div>
+         <h1>This is an Example of Border image</h1>
+    <table>
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Number</th>
+        </tr>
+        <tr>
+            <td>abc</td>
+            <td>xyz</td>
+            <td>123</td>
+        </tr>
+         <tr>
+            <td>abc</td>
+            <td>xyz</td>
+            <td>456</td>
+        </tr>
+         <tr>
+            <td>abc</td>
+            <td>xyz</td>
+            <td>789</td>
+        </tr>
+    </table>
+    
+</body>
+</html>

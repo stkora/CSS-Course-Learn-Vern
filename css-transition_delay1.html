@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of css transition delay property</title>
+    <style type="text/css">
+        body {
+            text-align: center;
+            
+        }
+        div {
+            margin: 150px;
+            width:100px ;
+            height: 100px;
+            background-color:skyblue ;
+            transition:background-color 1s , width 1s, height 2s, transform 2s ;
+            transition-delay : 0.5ms;  
+        }
+        div:hover {
+            width: 200px;
+            height: 200px;
+            background-color: brown;
+            transform: rotate(360deg);
+            -webkit-transform: rotate(360deg);
+
+        }    
+
+    </style>
+</head>
+<body>
+    <h3>Hover the div to change the color and width  or rotated.</h3>
+    <div class="">
+
+    </div>
+
+    </div>
+</body>
+</html>

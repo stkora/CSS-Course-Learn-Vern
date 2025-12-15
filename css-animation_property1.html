@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Animation 1</title>
+    <style type="text/css">
+        body {
+            text-align: center;
+
+        }
+        div {
+            margin: 0 auto;
+            width: 120px;
+            height: 100px;
+            background-color: red;
+            animation: myFirst 5s;
+            -webkit-animation: myFirst 5s ;
+            /* animation-iteration-count: infinite; */
+
+        
+        }
+        @keyframes myFirst {
+            from{background-color: red;}
+            to{background-color: black;}
+        }
+                 /* for safari browser */
+        @-webkit-keyframes myFirst {
+            from{background-color: red;}
+            to{background-color: black;}
+        }
+         
+    </style>
+</head>
+<body> 
+    <h3>Hover the rectangle to change the color</h3>
+    <div>
+
+    </div>
+</body>
+</html>

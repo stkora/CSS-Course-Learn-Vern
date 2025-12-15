@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example CSS  Hyphen</title>
+    <style type="text/css"> 
+    h3{
+        text-align: center;
+    }
+    div {
+        background-color: lightgreen;
+        width: 100px;
+        border: 1px solid black;
+    }
+    .hyphen-none{
+        hyphens: none;
+    }
+    .hyphen-manual {
+        hyphens: manual;
+    }
+    .hyphen-auto {
+        hyphens: auto;
+    }
+
+    </style>
+</head>
+<body>
+    <h3>Example Hyphen with hyphens: none values</h3>
+    <div class="hyphen-none">
+        in this div there is a 100000000000000ng word.
+    </div>
+
+    <h3>Example Hyphen with hyphens: manual values</h3>
+    <div class="hyphen-manual">
+        in this div there&shy; there is a 10000000&shy;0000000ng word.
+    </div>
+
+    <h3>Example Hyphen with hyphens: auto values</h3>
+    <div class="hyphen-auto">
+        in this div there&shy; there is a 10000000&shy;0000000ng word.
+    </div>
+    
+</body>
+</html>

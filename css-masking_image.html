@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This is an Example of Masking image</title>
+    <style type="text/css">
+        body {
+            text-align: center;
+        }
+        img {
+            width: 100px;
+            height: 100px;
+        }
+        #masked img{
+
+            width: 100px;
+            height: 100px;
+            -webkit-mask-image: url(image/rajib.jpg);
+
+        }
+        #masked1 img{
+            width: 100px;
+            height: 100px;
+            -webkit-mask-image:-webkit-grdient(linear,right top, right bottom ,from (rgba(0,0,0,0)),to ( rgba(0,0,0,0.9)));
+
+        }
+        #masked2  img{
+            width: 100px;
+            height: 100px;
+            -webkit-mask-image : radial-gradient(circle at 50% 50% ,blue 40%, rgba(0,0,0,0.3) 70%);
+        }
+
+    </style>
+</head>
+<body>
+    <h2>This an Example of masking</h2>
+       <h3>Original images</h3>
+
+    <img src="image/rajib.jpg" alt="">
+    <img src="image/wedding - Copy.jpg" alt="">
+
+           <h3>Using a masking effect</h3>
+
+    <img src="image/rajib.jpg" alt="" id="masked">
+
+
+    <h3>This is an Example of masking using linear gradient</h3>
+
+    <img src="image/rajib.jpg" alt="" id="masked1">
+
+
+    <h3>This is an Example of masking using Redial gradient</h3>
+
+    <img src="image/rajib.jpg" alt="" id="masked2">
+
+    
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Css transform origin 2D property</title>
+    <style type="text/css">
+        div{
+            height: 100px;
+            width: 400px;
+            border: 5px solid blue;
+            font-size: 20px;
+        }
+        .outer {
+            background-color: lightgreen;
+            margin: 200px;
+        }
+        .box {
+            background: url("image/rajib.jpg");
+            transform: rotate(35deg);
+            transform-origin: 5%  2%;
+        }
+        .outer1 {
+            margin: 300px;
+            background-color: lightgreen;
+
+        }
+        .box1 {
+            background: url("image/wedding\ -\ Copy.jpg");
+            /* transform: rotate(45deg);
+            transform-origin: 100px  200px; */
+
+            transform: rotate3d(3,2,1,75deg);
+            transform-origin: 70% 10% 150px;
+
+        }
+        .outer2 {
+            background-color: lightgreen;
+            margin: 350px;
+
+        }
+        .box2{
+            background: url("image/wedding\ -\ Copy.jpg");
+            /* transform: rotate(45deg);
+            transform-origin: 100px  200px; */
+
+            transform: rotate3d(3,2,1,75deg);
+            transform-origin:bottom right 200px;
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="outer">
+        Transform-Origin : 5% 2%;
+        <div class="box"></div>
+    </div>
+
+    <div class="outer1">
+        Transform-Origin : 100px 200px;
+        <div class="box1"></div>
+    </div>
+
+    <div class="outer2">
+        Transform-Origin : bottom right 200px;
+        <div class="box2"></div>
+    </div>
+</body>
+</html>

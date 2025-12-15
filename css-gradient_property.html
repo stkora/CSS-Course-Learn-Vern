@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of linear gradient property</title>
+    <style type="text/css">
+        #grad1 {
+            height: 100px;
+                     /* safari browser */
+            background: -webkit-linear-gradient(red,green);
+                         /* obra browser */
+            background:-o-linear-gradient(red,green);
+                        /* mozila browser */
+            background:-moz-linear-gradient(red,green);
+                          /* difault  */ 
+            background: linear-gradient( red,green);
+        }
+        #grad2 {
+            height: 100px;
+                     /* safari browser */
+            background: -webkit-linear-gradient(left,red,green);
+                         /* obra browser */
+            background:-o-linear-gradient(right,red,green);
+                        /* mozila browser */
+            background:-moz-linear-gradient(right,red,green);
+                          /* difault  */ 
+            background: linear-gradient(to right, red,green);
+        }
+        #grad3 {
+            height: 100px;
+                     /* safari browser */
+            background: -webkit-linear-gradient(left top,red,green);
+                         /* obra browser */
+            background:-o-linear-gradient(bottom,red,green);
+                        /* mozila browser */
+            background:-moz-linear-gradient(bottom,red,green);
+                          /* difault  */ 
+            background: linear-gradient( to bottom, red,green);
+        }
+        #grad4 {
+            width: 200px;
+            height: 200px;
+            background:-webkit-radial-gradient(blue,red,green);
+            background: -o-radial-gradient(blue,red,green);
+            background:-moz-radial-gradient(blue,red,green);
+            background: radial-gradient( blue 5%,red 10%,  green 60%);
+
+            
+        }
+        #grad5 {
+            width: 200px;
+            height: 200px;
+            background:-webkit-radial-gradient(blue,red,green);
+            background: -o-radial-gradient(blue,red,green);
+            background:-moz-radial-gradient(blue,red,green);
+            background: radial-gradient(blue,red,green);
+  
+        }
+        .grad6{
+            width: 200px;
+            height: 200px;
+            background-image: radial-gradient(farthest-side at left bottom,red,yellow,cyan);
+        }
+        .grad7{
+            width: 200px;
+            height: 200px;
+            background-image: radial-gradient(farthest-corner at left bottom,red,yellow,cyan);
+        }
+        .grad8{
+            width: 200px;
+            height: 200px;
+            background-image: radial-gradient(closest-side ,red,yellow,cyan);
+        }
+        .grad9{
+            width: 200px;
+            height: 200px;
+            background-image: radial-gradient(closest-corner ,red,yellow,cyan);
+        }
+
+
+    </style>
+</head>
+<body>
+    <h3>Linear Gradient - top to bottom (defalut)</h3>
+    <p>The linear gradient start at the top.It will show the  transition form red to green.</p>
+    <div  id="grad1"></div>
+
+    <h3>Linear Gradient - Left to right (defalut)</h3>
+    <p>The linear gradient start at Left to Right.It will show the  transition form red to green.</p>
+    <div  id="grad2"></div>
+
+
+    <h3>Linear Gradient - Diagonaly</h3>
+    <p>The linear gradient Diagonaly way.It will show the  transition form red to green.</p>
+    <div  id="grad3"></div>
+
+    <h3>Radial  Gradient  differently spaced</h3>
+    <div  id="grad4"></div>
+
+    <h3>Radial  Gradient  evenly spaced</h3>
+    <div  id="grad5"></div>
+ 
+    <h3>Radial  Gradient  farthest-side left or bottom spaced</h3>
+    <div  class="grad6"></div>
+
+    <h3>Radial  Gradient  farthest-corner</h3>
+    <div  class="grad7"></div>
+
+    <h3>Radial  Gradient  closest-side</h3>
+    <div  class="grad8"></div>
+
+    <h3>Radial  Gradient closest-corner</h3>
+    <div  class="grad9"></div>
+
+
+</body>
+</html>
